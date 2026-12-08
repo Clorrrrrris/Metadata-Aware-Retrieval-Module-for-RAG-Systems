@@ -1,4 +1,4 @@
-name: comp545_rag
+name: rag-env
 channels:
   - pytorch
   - nvidia
